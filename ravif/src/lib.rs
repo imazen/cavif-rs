@@ -536,12 +536,12 @@ fn default_encoder_omits_colr_box() {
 
     let parser = zenavif_parse::AvifParser::from_owned(result.avif_file).unwrap();
     // Default CICP matches zenavif-serialize's ColrBox::default(), so no colr box is written
-    assert!(parser.color_info().is_none(),
-        "default encoder should omit colr box (defaults match zenavif-serialize)");
-
-    // The AV1 bitstream still carries the correct values
+    // Preserve both established expectations and expose the exact metadata on failure.
     let md = parser.primary_metadata().unwrap();
     assert_eq!(md.bit_depth, 10, "default depth should be 10-bit");
+    assert!(parser.color_info().is_none(),
+        "default encoder should omit colr box (defaults match zenavif-serialize); found {:?}",
+        parser.color_info());
 }
 
 #[test]
