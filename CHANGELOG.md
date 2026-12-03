@@ -1,5 +1,7 @@
 # Changelog
 
+[![commits since latest release](https://img.shields.io/github/commits-since/imazen/cavif-rs/latest?style=flat-square)](https://github.com/imazen/cavif-rs/releases)
+
 zenravif is Imazen's fork of the excellent [ravif](https://github.com/kornelski/cavif-rs)
 encoder by Kornel Lesiński, extended for the zenrav1e fork's still-image work.
 (Changelog started 2026-07-03; earlier history lives in `git log`.)
