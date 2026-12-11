@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Moved:** The `zenravif` library crate has moved to [`imazen/zenavif`](https://github.com/imazen/zenavif) under [`crates/zenravif/`](https://github.com/imazen/zenavif/tree/main/crates/zenravif) with full git history preserved.
+>
+> All ongoing `zenravif` development, issues, and PRs live in [`imazen/zenavif`](https://github.com/imazen/zenavif). This repository is retained in place so existing historical git revision pins continue to resolve. For upstream `cavif`, see [`kornelski/cavif-rs`](https://github.com/kornelski/cavif-rs).
+
 # `cavif` — PNG/JPEG to AVIF converter
 
 Encoder/converter for AVIF images. Based on [`zenrav1e`](https://lib.rs/crates/zenrav1e) and [`zenavif-serialize`](https://lib.rs/crates/zenavif-serialize) via the [`zenravif`](https://lib.rs/crates/zenravif) crate, which makes it an almost pure-Rust tool (it uses C LCMS2 for color profiles).
